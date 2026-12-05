@@ -1,0 +1,6 @@
+# Зависимости работы 2 (pt02): свой BPE из работы 1, декодер на torch, тесты.
+# torch ставится CPU-сборкой:
+#   pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+numpy==2.4.6
+torch>=2.0
+pytest>=8.0
